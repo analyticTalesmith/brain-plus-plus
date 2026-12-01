@@ -1,0 +1,51 @@
+name: Research Spike
+description: Reduce uncertainty through timeboxed investigation.
+labels:
+  - "type: spike"
+
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Research Question
+      description: What uncertainty needs to be resolved?
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Why is this investigation necessary?
+
+  - type: input
+    id: timebox
+    attributes:
+      label: Timebox
+      placeholder: "90 minutes"
+    validations:
+      required: true
+
+  - type: textarea
+    id: approach
+    attributes:
+      label: Investigation Approach
+      description: Documentation, experiments, or prototypes to explore.
+
+  - type: textarea
+    id: deliverables
+    attributes:
+      label: Expected Deliverables
+      value: |
+        - [ ] Findings documented
+        - [ ] Alternatives evaluated
+        - [ ] Recommendation recorded
+        - [ ] Follow-up work identified
+    validations:
+      required: true
+
+  - type: textarea
+    id: decision
+    attributes:
+      label: Decision to Inform
+      description: What decision should this investigation enable?

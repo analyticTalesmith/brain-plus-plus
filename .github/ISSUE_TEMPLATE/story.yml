@@ -1,0 +1,61 @@
+name: User Story
+description: Define an independently valuable user capability.
+labels:
+  - "type: story"
+
+body:
+  - type: textarea
+    id: story
+    attributes:
+      label: User Story
+      value: |
+        As a ...
+        I want ...
+        So that ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Why is this capability valuable?
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      description: Define observable, testable outcomes.
+      value: |
+        - [ ]
+    validations:
+      required: true
+
+  - type: textarea
+    id: considerations
+    attributes:
+      label: Technical Considerations
+      description: Relevant constraints, architecture, or design decisions.
+
+  - type: textarea
+    id: tasks
+    attributes:
+      label: Implementation Checklist
+      value: |
+        - [ ]
+
+  - type: textarea
+    id: learning
+    attributes:
+      label: Learning Objectives
+      description: What knowledge or skills should this work develop?
+
+  - type: textarea
+    id: exclusions
+    attributes:
+      label: Out of Scope
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies

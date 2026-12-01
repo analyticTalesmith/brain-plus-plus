@@ -1,0 +1,43 @@
+name: Technical Task
+description: Define independently deliverable engineering work.
+labels:
+  - "type: task"
+
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+      description: What technical outcome is required?
+    validations:
+      required: true
+
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Rationale
+      description: Why is this work necessary?
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ]
+    validations:
+      required: true
+
+  - type: textarea
+    id: implementation
+    attributes:
+      label: Implementation Considerations
+
+  - type: textarea
+    id: learning
+    attributes:
+      label: Learning Objectives
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
