@@ -6,6 +6,14 @@ updates:
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 3
+
+    ignore:
+      # Retain TypeScript 6.0 until typescript-eslint supports newer compiler versions.
+      - dependency-name: "typescript"
+        update-types:
+          - "version-update:semver-major"
+          - "version-update:semver-minor"
+
     groups:
       development-dependencies:
         dependency-type: "development"
