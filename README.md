@@ -25,3 +25,8 @@ The project is being developed incrementally, beginning with foundational LLM in
 ## Development
 
 Brain++ is being built in public using an iterative development process. The repository documents both the resulting software and the engineering decisions behind its evolution.
+
+## License
+
+Brain++ is licensed under the Apache License 2.0.
+See [LICENSE](LICENSE) for details.
