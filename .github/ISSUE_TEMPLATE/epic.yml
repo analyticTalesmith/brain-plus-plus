@@ -1,0 +1,47 @@
+name: Epic
+description: Define a major product capability or strategic outcome.
+labels:
+  - "type: epic"
+
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: What significant problem does this epic address?
+    validations:
+      required: true
+
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired Outcome
+      description: What capability should exist when this epic is complete?
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Major capabilities included in this epic.
+
+  - type: textarea
+    id: success
+    attributes:
+      label: Success Criteria
+      description: How will completion of this epic be demonstrated?
+      value: |
+        - [ ]
+    validations:
+      required: true
+
+  - type: textarea
+    id: exclusions
+    attributes:
+      label: Out of Scope
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies and Risks

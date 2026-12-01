@@ -1,0 +1,60 @@
+name: Bug Report
+description: Report incorrect or unexpected behavior.
+labels:
+  - "type: bug"
+
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      value: |
+        - Operating system:
+        - Node.js version:
+        - Brain++ version:
+        - LLM provider:
+        - Model:
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant Logs
+      description: Remove credentials, private knowledge, and personal information.
+      render: shell
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Context
