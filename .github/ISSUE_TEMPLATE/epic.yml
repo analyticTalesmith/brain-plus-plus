@@ -1,7 +1,8 @@
 name: Epic
 description: Define a major product capability or strategic outcome.
+type: Feature
 labels:
-  - "type: epic"
+  - epic
 
 body:
   - type: textarea

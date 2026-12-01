@@ -1,7 +1,8 @@
 name: Bug Report
 description: Report incorrect or unexpected behavior.
+type: Bug
 labels:
-  - "type: bug"
+  - bug
 
 body:
   - type: textarea

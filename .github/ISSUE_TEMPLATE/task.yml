@@ -1,7 +1,6 @@
 name: Technical Task
 description: Define independently deliverable engineering work.
-labels:
-  - "type: task"
+type: Task
 
 body:
   - type: textarea
