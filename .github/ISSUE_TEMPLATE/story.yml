@@ -1,7 +1,8 @@
 name: User Story
 description: Define an independently valuable user capability.
+type: Feature
 labels:
-  - "type: story"
+  - story
 
 body:
   - type: textarea

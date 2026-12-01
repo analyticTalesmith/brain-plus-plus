@@ -1,7 +1,8 @@
 name: Research Spike
 description: Reduce uncertainty through timeboxed investigation.
+type: Task
 labels:
-  - "type: spike"
+  - spike
 
 body:
   - type: textarea
