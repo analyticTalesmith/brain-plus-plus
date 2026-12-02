@@ -97,17 +97,17 @@ Create the diagrams necessary to reason about the proposed architecture.
 
 Select diagrams according to the question being answered:
 
-| Question | Model |
-|---|---|
-| Who interacts with the system? | System context diagram |
-| What runtime applications and stores exist? | Container diagram |
-| How are responsibilities separated? | Component diagram |
-| How do components interact over time? | Sequence diagram |
-| How does a workflow branch? | Activity diagram |
-| Which state transitions are valid? | State machine |
-| How is information represented? | Data model |
-| Where does information cross trust boundaries? | Data flow diagram |
-| Where does software execute? | Deployment diagram |
+| Question                                       | Model                  |
+| ---------------------------------------------- | ---------------------- |
+| Who interacts with the system?                 | System context diagram |
+| What runtime applications and stores exist?    | Container diagram      |
+| How are responsibilities separated?            | Component diagram      |
+| How do components interact over time?          | Sequence diagram       |
+| How does a workflow branch?                    | Activity diagram       |
+| Which state transitions are valid?             | State machine          |
+| How is information represented?                | Data model             |
+| Where does information cross trust boundaries? | Data flow diagram      |
+| Where does software execute?                   | Deployment diagram     |
 
 Model significant normal and failure paths where applicable.
 

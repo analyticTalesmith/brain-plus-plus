@@ -76,47 +76,47 @@ The following nineteen layers form a reference taxonomy. They are not nineteen m
 
 ### Tier A: Static Verification Gates
 
-| Layer | Concern | Anti-bloat rule |
-|---|---|---|
-| 0 | Types, lint, infrastructure policy | Do not duplicate guarantees already enforced by static analysis. |
-| 1 | Content, frontmatter, link integrity | Prefer schema and build-time validation over individual content tests. |
-| 2 | Design-system and syntax-tree rules | Prefer linting and structural rules over repetitive style assertions. |
-| 3 | Security, secrets, supply chain | Automate relevant scanning and apply risk-based failure policies. |
-| 4 | Skill and prompt structure | Validate structural contracts without pinning incidental wording. |
+| Layer | Concern                              | Anti-bloat rule                                                        |
+| ----- | ------------------------------------ | ---------------------------------------------------------------------- |
+| 0     | Types, lint, infrastructure policy   | Do not duplicate guarantees already enforced by static analysis.       |
+| 1     | Content, frontmatter, link integrity | Prefer schema and build-time validation over individual content tests. |
+| 2     | Design-system and syntax-tree rules  | Prefer linting and structural rules over repetitive style assertions.  |
+| 3     | Security, secrets, supply chain      | Automate relevant scanning and apply risk-based failure policies.      |
+| 4     | Skill and prompt structure           | Validate structural contracts without pinning incidental wording.      |
 
 ### Tier B: Pure Logic and Assertion Quality
 
-| Layer | Concern | Anti-bloat rule |
-|---|---|---|
-| 5 | Pure logic and properties | Prefer meaningful properties and parameterized cases over repetitive examples. |
-| 6 | Stateful models and protocol fuzzing | Exercise state transitions through reusable generators and reference models. |
-| 7 | Mutation testing | Strengthen weak assertions before increasing test count. |
+| Layer | Concern                              | Anti-bloat rule                                                                |
+| ----- | ------------------------------------ | ------------------------------------------------------------------------------ |
+| 5     | Pure logic and properties            | Prefer meaningful properties and parameterized cases over repetitive examples. |
+| 6     | Stateful models and protocol fuzzing | Exercise state transitions through reusable generators and reference models.   |
+| 7     | Mutation testing                     | Strengthen weak assertions before increasing test count.                       |
 
 ### Tier C: Protocol, Data, Contracts and Concurrency
 
-| Layer | Concern | Anti-bloat rule |
-|---|---|---|
-| 8 | CLI and protocol harnesses | Exercise real process and protocol boundaries when those boundaries carry the risk. |
-| 9 | Data, interface and authorization integration | Do not mock away the dependency or interaction being verified. |
-| 10 | Consumer-driven contracts | Verify shared interface expectations without unnecessary end-to-end journeys. |
-| 11 | Migration and rollback | Verify relevant upgrade, compatibility and recovery paths when persistent representations change. |
-| 12 | Concurrency and idempotency | Consolidate equivalent race and retry scenarios into reusable operation-level checks. |
+| Layer | Concern                                       | Anti-bloat rule                                                                                   |
+| ----- | --------------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| 8     | CLI and protocol harnesses                    | Exercise real process and protocol boundaries when those boundaries carry the risk.               |
+| 9     | Data, interface and authorization integration | Do not mock away the dependency or interaction being verified.                                    |
+| 10    | Consumer-driven contracts                     | Verify shared interface expectations without unnecessary end-to-end journeys.                     |
+| 11    | Migration and rollback                        | Verify relevant upgrade, compatibility and recovery paths when persistent representations change. |
+| 12    | Concurrency and idempotency                   | Consolidate equivalent race and retry scenarios into reusable operation-level checks.             |
 
 ### Tier D: Interface, Visual, Performance and Acceptance
 
-| Layer | Concern | Anti-bloat rule |
-|---|---|---|
-| 13 | Interactive component contracts | Prefer parameterized scenarios across component families. |
-| 14 | Focus, overlay and accessibility stress | Incorporate shared accessibility checks into relevant interaction scenarios. |
-| 15 | Visual and responsive verification | Select representative paths, viewports and states. |
-| 16 | Acceptance journeys and user-facing performance | Reserve journeys for meaningful cross-boundary behavior. |
+| Layer | Concern                                         | Anti-bloat rule                                                              |
+| ----- | ----------------------------------------------- | ---------------------------------------------------------------------------- |
+| 13    | Interactive component contracts                 | Prefer parameterized scenarios across component families.                    |
+| 14    | Focus, overlay and accessibility stress         | Incorporate shared accessibility checks into relevant interaction scenarios. |
+| 15    | Visual and responsive verification              | Select representative paths, viewports and states.                           |
+| 16    | Acceptance journeys and user-facing performance | Reserve journeys for meaningful cross-boundary behavior.                     |
 
 ### Tier E: Evaluations, Resilience and Operational Verification
 
-| Layer | Concern | Anti-bloat rule |
-|---|---|---|
-| 17 | Model, skill and agent evaluations | Prefer deterministic behavioral evidence where available; evaluate semantic quality where necessary. |
-| 18 | Chaos, live security, operational performance and canaries | Run expensive or disruptive checks in appropriate environments and execution windows. |
+| Layer | Concern                                                    | Anti-bloat rule                                                                                      |
+| ----- | ---------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| 17    | Model, skill and agent evaluations                         | Prefer deterministic behavioral evidence where available; evaluate semantic quality where necessary. |
+| 18    | Chaos, live security, operational performance and canaries | Run expensive or disruptive checks in appropriate environments and execution windows.                |
 
 Some layers are verification techniques rather than conventional test levels. For example, mutation testing evaluates assertion quality and may operate across multiple layers.
 
