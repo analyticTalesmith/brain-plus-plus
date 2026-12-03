@@ -16,6 +16,7 @@
     "test:watch": "vitest",
     "test:unit": "vitest run tests/unit/",
     "test:unit:inference": "vitest run tests/unit/inference/",
+    "test:unit:distillery": "vitest run tests/unit/distillery/",
     "check": "npm run typecheck && npm run lint && npm run format:check && npm test"
   },
   "keywords": [],
