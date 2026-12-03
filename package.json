@@ -14,6 +14,8 @@
     "format:check": "prettier --check .",
     "test": "vitest run",
     "test:watch": "vitest",
+    "test:unit": "vitest run tests/unit/",
+    "test:unit:inference": "vitest run tests/unit/inference/",
     "check": "npm run typecheck && npm run lint && npm run format:check && npm test"
   },
   "keywords": [],
@@ -35,5 +37,8 @@
     "typescript": "~6.0.0",
     "typescript-eslint": "^8.74.0",
     "vitest": "^5.1.2"
+  },
+  "imports": {
+    "#src/*": "./src/*"
   }
 }
