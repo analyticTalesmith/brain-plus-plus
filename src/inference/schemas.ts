@@ -9,6 +9,7 @@ export const InferenceConfigSchema = z
     }),
     apiKey: z.string().min(1).optional(),
     model: z.string().min(1),
+    timeoutMs: z.number().int().positive().max(2_147_483_647).optional(),
   })
   .refine((config) => !config.apiKey || URL.parse(config.endpoint)?.protocol === "https:", {
     message: "HTTPS is required when an API key is provided.",
